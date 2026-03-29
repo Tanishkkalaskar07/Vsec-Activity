@@ -1,0 +1,1001 @@
+Age,Gender,GPA,Math_Score,Science_Score,English_Score,SAT_Score,Technical_Skill,Industry_Interest,Recommended_Career
+18,Female,7.9,54,85,96,1191,Writing,Healthcare,Doctor
+27,Male,8.46,73,91,78,1460,Writing,Education,Professor
+22,Female,7.64,72,50,71,1204,Graphic Design,Arts,Artist
+24,Female,7.06,67,91,71,1118,Writing,Healthcare,Doctor
+21,Female,7.92,58,62,77,1082,Writing,Arts,Musician
+25,Female,8.91,59,90,62,1387,Public Speaking,Government,Civil Servant
+22,Male,7.25,55,80,95,973,Public Speaking,Government,Civil Servant
+25,Female,7.92,91,64,60,1049,Graphic Design,Arts,Artist
+21,Female,6.44,83,57,69,1086,Programming,Technology,Data Analyst
+28,Male,6.52,80,92,65,1191,Writing,Arts,Musician
+18,Male,7.63,80,90,71,1299,Public Speaking,Government,Civil Servant
+27,Female,6.6,96,97,68,1029,Writing,Education,Professor
+21,Male,7.72,66,95,71,1056,Programming,Technology,Data Analyst
+29,Male,8.08,77,93,51,1395,Graphic Design,Arts,Artist
+27,Male,7.78,91,63,54,1000,Data Analysis,Finance,Financial Analyst
+18,Male,8.84,58,68,96,914,Writing,Healthcare,Doctor
+21,Female,6.22,76,50,84,1044,Graphic Design,Arts,Artist
+26,Male,7.4,95,78,95,1266,Writing,Healthcare,Doctor
+26,Female,8.34,80,72,95,1263,Public Speaking,Government,Civil Servant
+30,Male,8.09,54,52,92,1497,Graphic Design,Arts,Artist
+19,Male,8.05,75,64,73,1280,Writing,Education,Professor
+21,Male,6.91,71,83,96,1329,Writing,Education,Professor
+24,Female,6.08,84,70,90,909,Writing,Education,Professor
+22,Female,8.61,56,53,55,1315,Data Analysis,Finance,Financial Analyst
+21,Male,8.49,50,53,69,1068,Public Speaking,Government,Civil Servant
+27,Male,9.63,74,94,97,940,Writing,Arts,Musician
+21,Male,6.45,73,76,94,1301,Writing,Healthcare,Doctor
+22,Male,6.17,58,57,66,936,Writing,Arts,Musician
+22,Male,9.39,91,68,93,1028,Writing,Education,Professor
+25,Male,8.63,70,58,59,1101,Writing,Arts,Musician
+20,Female,6.36,73,90,61,1370,Writing,Arts,Musician
+24,Female,8.89,72,86,61,1268,Writing,Healthcare,Doctor
+30,Male,9.28,67,60,70,1173,Writing,Education,Professor
+30,Female,7.43,70,80,74,1077,Public Speaking,Government,Civil Servant
+27,Male,8.38,84,89,76,1008,Data Analysis,Finance,Financial Analyst
+25,Female,6.67,85,93,100,1084,Programming,Technology,Data Analyst
+19,Female,6.16,77,58,67,1222,Programming,Technology,Data Analyst
+23,Male,6.6,68,92,64,982,Programming,Technology,Data Analyst
+25,Male,6.21,64,96,85,1428,Writing,Healthcare,Doctor
+22,Female,6.35,51,83,76,1075,Programming,Technology,Data Analyst
+24,Female,8.44,88,68,50,1325,Writing,Education,Professor
+27,Female,6.54,52,73,71,1289,Writing,Healthcare,Doctor
+20,Female,9.86,73,87,64,1107,Public Speaking,Government,Civil Servant
+22,Male,8.32,77,60,57,1423,Programming,Technology,Data Analyst
+29,Male,7.36,90,96,94,1093,Data Analysis,Finance,Financial Analyst
+26,Female,9.06,86,91,78,1257,Programming,Technology,Data Analyst
+28,Male,8.09,79,63,74,1249,Graphic Design,Arts,Artist
+20,Female,8.94,77,54,57,1106,Programming,Technology,Data Analyst
+29,Female,7.54,57,71,97,1413,Writing,Arts,Musician
+24,Female,8.94,50,67,95,1416,Public Speaking,Government,Civil Servant
+18,Female,9.94,83,90,68,943,Writing,Healthcare,Doctor
+18,Female,7.87,95,75,67,1259,Writing,Arts,Musician
+22,Male,7.43,52,60,53,964,Public Speaking,Government,Civil Servant
+25,Male,6.61,84,71,97,1307,Programming,Technology,Data Analyst
+26,Male,8.56,96,88,53,1258,Data Analysis,Finance,Financial Analyst
+28,Male,8.05,72,93,64,1175,Graphic Design,Arts,Artist
+23,Male,9.79,62,59,68,924,Writing,Healthcare,Doctor
+21,Male,7.9,50,94,64,944,Graphic Design,Arts,Artist
+26,Female,8.57,97,90,61,1138,Programming,Technology,Data Analyst
+28,Female,9.04,88,83,63,1382,Graphic Design,Arts,Artist
+30,Female,9.04,65,82,87,1236,Public Speaking,Government,Civil Servant
+24,Male,8.06,98,81,90,1092,Public Speaking,Government,Civil Servant
+28,Female,7.36,81,78,66,1323,Public Speaking,Government,Civil Servant
+18,Male,8.66,91,52,85,1173,Public Speaking,Government,Civil Servant
+27,Male,9.38,77,99,90,1154,Writing,Education,Professor
+26,Female,7.41,66,75,51,955,Data Analysis,Finance,Financial Analyst
+23,Male,6.08,89,98,73,1427,Writing,Education,Professor
+22,Male,6.96,96,67,69,1491,Public Speaking,Government,Civil Servant
+19,Female,8.91,95,66,50,1018,Public Speaking,Government,Civil Servant
+25,Female,9.82,72,51,62,1223,Writing,Healthcare,Doctor
+22,Male,7.26,64,96,53,1224,Data Analysis,Finance,Financial Analyst
+26,Male,6.76,73,57,61,1324,Graphic Design,Arts,Artist
+28,Female,6.03,85,88,96,1106,Graphic Design,Arts,Artist
+28,Female,7.4,89,100,85,1307,Programming,Technology,Data Analyst
+18,Female,8.72,77,99,67,1101,Programming,Technology,Data Analyst
+24,Female,6.78,81,70,52,1052,Writing,Arts,Musician
+26,Female,8.57,62,74,60,997,Writing,Healthcare,Doctor
+22,Male,7.79,66,71,70,1440,Programming,Technology,Data Analyst
+26,Male,6.33,74,56,80,1146,Data Analysis,Finance,Financial Analyst
+22,Female,7.17,61,54,87,971,Public Speaking,Government,Civil Servant
+21,Male,7.43,50,93,86,1350,Data Analysis,Finance,Financial Analyst
+25,Male,8.55,52,59,90,940,Writing,Arts,Musician
+20,Male,7.14,61,73,52,1312,Graphic Design,Arts,Artist
+26,Male,9.32,64,82,76,1077,Writing,Arts,Musician
+27,Male,9.4,85,89,96,1136,Programming,Technology,Data Analyst
+26,Female,9.41,53,79,82,1042,Writing,Education,Professor
+28,Male,9.87,93,63,60,1164,Writing,Healthcare,Doctor
+19,Male,6.24,53,93,61,1031,Graphic Design,Arts,Artist
+23,Male,7.66,63,94,66,1244,Graphic Design,Arts,Artist
+29,Female,6.73,57,51,73,1278,Writing,Education,Professor
+29,Male,6.28,84,64,57,944,Programming,Technology,Data Analyst
+18,Female,6.6,78,51,62,1158,Writing,Education,Professor
+29,Male,8.14,67,69,99,958,Data Analysis,Finance,Financial Analyst
+22,Male,8.04,50,81,72,1267,Public Speaking,Government,Civil Servant
+29,Male,7.33,90,99,98,1270,Data Analysis,Finance,Financial Analyst
+28,Female,8.23,69,66,70,1047,Public Speaking,Government,Civil Servant
+22,Female,7.46,80,60,98,1111,Writing,Healthcare,Doctor
+30,Male,9.5,56,89,56,1345,Writing,Arts,Musician
+26,Female,7.1,64,73,81,1244,Writing,Education,Professor
+29,Male,9.98,85,99,50,1438,Writing,Education,Professor
+18,Male,9.16,58,64,90,1135,Writing,Arts,Musician
+20,Female,9.97,87,97,65,920,Writing,Education,Professor
+20,Male,7.78,50,74,68,1356,Writing,Arts,Musician
+27,Female,8.85,52,51,97,1457,Writing,Education,Professor
+28,Male,8.96,80,66,69,972,Public Speaking,Government,Civil Servant
+19,Female,6.17,79,60,96,1146,Public Speaking,Government,Civil Servant
+29,Female,7.61,77,60,89,1425,Writing,Arts,Musician
+27,Female,8.05,62,72,82,1181,Writing,Arts,Musician
+22,Male,9.87,77,98,71,963,Writing,Education,Professor
+24,Male,6.66,55,88,63,921,Writing,Education,Professor
+28,Male,6.62,54,88,83,979,Data Analysis,Finance,Financial Analyst
+27,Female,9.14,76,70,100,1038,Writing,Arts,Musician
+28,Male,7.71,58,62,67,1118,Data Analysis,Finance,Financial Analyst
+22,Male,7.54,64,58,72,1048,Writing,Arts,Musician
+23,Female,8.37,55,50,62,1277,Programming,Technology,Data Analyst
+22,Male,7.47,68,79,89,1488,Writing,Education,Professor
+26,Male,8.79,70,94,50,1017,Data Analysis,Finance,Financial Analyst
+18,Male,8.06,60,56,54,1320,Writing,Education,Professor
+22,Female,6.06,57,75,99,1273,Writing,Education,Professor
+19,Male,8.69,93,82,67,1035,Data Analysis,Finance,Financial Analyst
+28,Male,8.51,63,56,80,1316,Programming,Technology,Data Analyst
+29,Male,8.27,63,50,57,1212,Public Speaking,Government,Civil Servant
+19,Male,6.38,52,89,68,1414,Public Speaking,Government,Civil Servant
+27,Male,8.67,76,80,88,1461,Programming,Technology,Data Analyst
+26,Female,7.04,93,88,53,1410,Data Analysis,Finance,Financial Analyst
+24,Male,8.15,99,96,53,1177,Programming,Technology,Data Analyst
+28,Male,9.26,76,95,63,1123,Writing,Education,Professor
+28,Male,6.49,75,65,63,998,Data Analysis,Finance,Financial Analyst
+27,Male,6.88,80,62,75,977,Writing,Education,Professor
+27,Female,7.05,84,87,88,1415,Writing,Healthcare,Doctor
+21,Female,8.17,81,69,91,1175,Graphic Design,Arts,Artist
+23,Male,6.48,58,67,98,964,Programming,Technology,Data Analyst
+29,Female,8.48,56,93,76,1198,Writing,Healthcare,Doctor
+30,Female,8.56,68,77,94,1211,Graphic Design,Arts,Artist
+18,Male,6.46,97,67,87,980,Public Speaking,Government,Civil Servant
+21,Female,6.2,90,67,79,1069,Writing,Education,Professor
+20,Male,9.47,65,54,71,1379,Writing,Healthcare,Doctor
+30,Female,6.35,79,68,64,1258,Writing,Healthcare,Doctor
+28,Male,9.87,74,66,100,1145,Data Analysis,Finance,Financial Analyst
+18,Male,9.87,74,89,93,1189,Public Speaking,Government,Civil Servant
+23,Male,8.27,90,77,78,1066,Public Speaking,Government,Civil Servant
+28,Male,7.16,81,52,55,1216,Data Analysis,Finance,Financial Analyst
+20,Female,8.29,53,100,60,1285,Programming,Technology,Data Analyst
+25,Female,9.52,59,82,89,923,Programming,Technology,Data Analyst
+24,Male,7.09,65,90,77,1190,Writing,Healthcare,Doctor
+18,Female,7.09,89,79,98,1340,Writing,Education,Professor
+27,Female,9.72,79,91,56,1223,Public Speaking,Government,Civil Servant
+24,Male,7.63,100,92,50,918,Writing,Healthcare,Doctor
+29,Male,6.7,93,85,51,922,Graphic Design,Arts,Artist
+22,Male,6.28,85,55,52,915,Writing,Education,Professor
+26,Male,8.91,73,94,63,1118,Programming,Technology,Data Analyst
+21,Female,7.36,89,97,68,1358,Data Analysis,Finance,Financial Analyst
+20,Male,8.57,61,92,64,1292,Writing,Arts,Musician
+27,Female,7.7,94,89,86,1389,Data Analysis,Finance,Financial Analyst
+22,Female,8.05,96,73,78,1174,Writing,Arts,Musician
+27,Female,7.35,83,84,99,1062,Graphic Design,Arts,Artist
+30,Male,9.56,99,64,63,1306,Data Analysis,Finance,Financial Analyst
+26,Male,8.64,59,60,79,1096,Writing,Healthcare,Doctor
+23,Female,8.33,78,59,89,1427,Data Analysis,Finance,Financial Analyst
+27,Female,6.6,76,87,62,1392,Graphic Design,Arts,Artist
+24,Female,6.98,95,82,67,937,Data Analysis,Finance,Financial Analyst
+23,Male,7.95,82,73,83,1121,Data Analysis,Finance,Financial Analyst
+21,Male,9.65,69,50,65,1307,Programming,Technology,Data Analyst
+25,Male,8.58,79,55,71,948,Writing,Arts,Musician
+19,Male,8.59,53,99,74,1176,Writing,Healthcare,Doctor
+18,Male,9.02,61,82,83,901,Programming,Technology,Data Analyst
+21,Male,8.16,95,53,68,949,Writing,Healthcare,Doctor
+25,Female,8.95,55,77,57,1057,Data Analysis,Finance,Financial Analyst
+24,Female,6.65,89,62,98,1098,Writing,Education,Professor
+30,Female,7.97,97,78,66,1200,Writing,Education,Professor
+26,Male,7.41,91,79,67,1075,Data Analysis,Finance,Financial Analyst
+25,Female,6.73,66,65,86,1122,Writing,Education,Professor
+23,Male,6.06,89,90,73,1004,Data Analysis,Finance,Financial Analyst
+22,Female,9.7,80,83,79,1015,Programming,Technology,Data Analyst
+27,Female,9.74,65,93,93,1434,Writing,Education,Professor
+22,Male,6.78,75,72,83,973,Data Analysis,Finance,Financial Analyst
+29,Male,6.68,50,88,74,1342,Programming,Technology,Data Analyst
+28,Male,9.78,77,60,70,1340,Writing,Healthcare,Doctor
+23,Female,8.15,66,63,69,1368,Programming,Technology,Data Analyst
+26,Female,6.03,53,82,91,1339,Data Analysis,Finance,Financial Analyst
+18,Female,8.69,59,76,91,1234,Writing,Arts,Musician
+20,Female,7.58,55,70,87,1305,Graphic Design,Arts,Artist
+22,Male,8.3,97,51,72,984,Data Analysis,Finance,Financial Analyst
+24,Female,7.67,91,83,84,1287,Writing,Arts,Musician
+25,Male,8.09,99,100,90,1041,Public Speaking,Government,Civil Servant
+24,Female,7.43,92,99,86,1115,Writing,Education,Professor
+19,Male,8.45,89,65,57,1264,Writing,Education,Professor
+21,Male,8.64,71,55,77,1320,Writing,Education,Professor
+23,Male,9.27,68,64,54,1483,Public Speaking,Government,Civil Servant
+24,Female,8.97,79,68,89,1429,Data Analysis,Finance,Financial Analyst
+24,Female,8.74,69,75,61,1175,Writing,Arts,Musician
+21,Male,7.18,62,71,77,914,Public Speaking,Government,Civil Servant
+22,Male,6.28,67,77,61,1260,Writing,Education,Professor
+27,Female,9.01,56,59,100,1413,Graphic Design,Arts,Artist
+28,Female,9.18,62,50,71,1227,Writing,Arts,Musician
+22,Male,8.6,87,69,76,1364,Writing,Education,Professor
+26,Male,9.72,56,55,69,1226,Data Analysis,Finance,Financial Analyst
+23,Male,6.89,71,93,54,1265,Writing,Healthcare,Doctor
+25,Female,9.09,51,76,79,1414,Public Speaking,Government,Civil Servant
+26,Male,6.37,66,77,91,1266,Writing,Arts,Musician
+29,Male,7.95,100,59,97,1078,Writing,Education,Professor
+30,Female,7.34,59,54,70,1356,Programming,Technology,Data Analyst
+29,Male,6.4,85,85,87,1353,Writing,Education,Professor
+23,Female,9.78,73,86,76,1418,Public Speaking,Government,Civil Servant
+19,Male,8.22,95,58,83,1460,Data Analysis,Finance,Financial Analyst
+25,Female,7.54,87,95,89,915,Programming,Technology,Data Analyst
+29,Female,9.09,95,75,88,1030,Programming,Technology,Data Analyst
+20,Male,7.37,98,82,78,1286,Writing,Arts,Musician
+28,Female,9.1,74,77,80,1121,Graphic Design,Arts,Artist
+19,Female,8.52,84,96,67,1027,Public Speaking,Government,Civil Servant
+19,Female,9.19,89,74,85,1228,Writing,Healthcare,Doctor
+27,Male,7.86,95,73,57,1283,Writing,Arts,Musician
+18,Male,7.31,82,64,98,1303,Writing,Education,Professor
+24,Male,7.74,83,67,69,1326,Programming,Technology,Data Analyst
+19,Male,9.24,73,92,99,1443,Data Analysis,Finance,Financial Analyst
+28,Male,9.52,92,80,93,906,Public Speaking,Government,Civil Servant
+28,Female,8.39,100,59,55,1059,Writing,Arts,Musician
+18,Male,9.82,68,70,51,1350,Programming,Technology,Data Analyst
+20,Female,8.13,67,66,86,1453,Writing,Healthcare,Doctor
+23,Female,6.39,79,80,67,1151,Writing,Arts,Musician
+18,Male,6.32,81,53,60,918,Data Analysis,Finance,Financial Analyst
+21,Female,8.07,63,60,64,1213,Writing,Healthcare,Doctor
+26,Female,6.78,55,73,99,1066,Graphic Design,Arts,Artist
+21,Female,7.92,69,56,91,1350,Writing,Arts,Musician
+19,Female,7.21,72,97,89,908,Graphic Design,Arts,Artist
+25,Male,6.98,85,66,71,1302,Graphic Design,Arts,Artist
+22,Female,8.22,55,77,60,1185,Programming,Technology,Data Analyst
+26,Female,9.11,64,100,99,1464,Graphic Design,Arts,Artist
+27,Male,8.91,94,52,91,1157,Programming,Technology,Data Analyst
+27,Male,9.29,83,94,89,1226,Data Analysis,Finance,Financial Analyst
+26,Male,9.38,59,63,97,1422,Graphic Design,Arts,Artist
+28,Female,7.82,87,79,88,1294,Public Speaking,Government,Civil Servant
+18,Female,8.89,91,81,83,933,Writing,Arts,Musician
+27,Male,6.87,60,97,96,1290,Data Analysis,Finance,Financial Analyst
+19,Male,9.18,92,98,71,1005,Writing,Education,Professor
+28,Female,7.75,88,83,63,1316,Graphic Design,Arts,Artist
+25,Male,9.71,65,86,51,1466,Graphic Design,Arts,Artist
+23,Male,8.08,66,59,67,943,Programming,Technology,Data Analyst
+20,Male,7.93,55,73,68,1052,Writing,Arts,Musician
+20,Female,8.06,79,53,75,1231,Writing,Arts,Musician
+30,Male,6.72,66,67,96,1275,Writing,Healthcare,Doctor
+18,Male,7.18,57,85,73,1202,Writing,Education,Professor
+18,Female,8.74,53,95,89,1430,Programming,Technology,Data Analyst
+19,Female,8.01,50,70,58,1485,Data Analysis,Finance,Financial Analyst
+23,Female,6.5,79,64,78,1053,Writing,Education,Professor
+26,Male,6.73,78,66,74,1220,Writing,Arts,Musician
+22,Female,8.1,77,62,91,1169,Public Speaking,Government,Civil Servant
+22,Female,8.05,60,65,68,925,Graphic Design,Arts,Artist
+18,Male,7.64,91,78,96,1038,Writing,Healthcare,Doctor
+28,Female,6.17,82,84,98,909,Graphic Design,Arts,Artist
+21,Male,7.16,89,50,88,1405,Graphic Design,Arts,Artist
+25,Male,7.17,85,94,55,1203,Writing,Arts,Musician
+22,Female,6.38,57,75,98,1168,Programming,Technology,Data Analyst
+30,Female,7.0,87,67,91,1458,Programming,Technology,Data Analyst
+28,Female,9.8,52,88,76,1210,Programming,Technology,Data Analyst
+24,Female,7.04,89,53,53,921,Programming,Technology,Data Analyst
+28,Male,7.96,73,52,55,1238,Public Speaking,Government,Civil Servant
+21,Female,8.11,58,87,100,1471,Public Speaking,Government,Civil Servant
+22,Female,8.1,87,51,89,903,Writing,Arts,Musician
+18,Female,6.46,52,58,88,925,Programming,Technology,Data Analyst
+29,Male,9.29,57,64,65,1036,Writing,Education,Professor
+26,Male,8.43,55,86,56,1205,Writing,Healthcare,Doctor
+26,Male,7.85,63,72,77,1409,Programming,Technology,Data Analyst
+27,Female,8.42,91,71,71,1316,Writing,Arts,Musician
+20,Male,8.91,50,76,88,953,Programming,Technology,Data Analyst
+26,Female,9.54,51,62,84,1406,Programming,Technology,Data Analyst
+21,Female,9.36,74,74,59,1100,Data Analysis,Finance,Financial Analyst
+23,Female,7.55,98,100,89,1264,Public Speaking,Government,Civil Servant
+21,Male,7.76,88,58,97,1480,Graphic Design,Arts,Artist
+25,Female,6.15,70,78,87,1095,Data Analysis,Finance,Financial Analyst
+24,Male,9.2,85,84,73,1276,Writing,Healthcare,Doctor
+20,Male,6.16,100,66,75,966,Public Speaking,Government,Civil Servant
+19,Male,6.51,71,85,50,1160,Data Analysis,Finance,Financial Analyst
+28,Female,9.35,73,97,57,1017,Graphic Design,Arts,Artist
+23,Female,8.33,81,97,58,1431,Writing,Arts,Musician
+26,Female,6.31,83,73,74,1373,Writing,Healthcare,Doctor
+28,Female,8.89,61,96,56,1296,Graphic Design,Arts,Artist
+21,Male,7.68,91,81,99,1089,Writing,Education,Professor
+22,Female,7.03,62,82,53,1352,Graphic Design,Arts,Artist
+22,Female,6.72,68,88,71,945,Writing,Healthcare,Doctor
+28,Female,8.42,95,96,98,1377,Data Analysis,Finance,Financial Analyst
+24,Female,7.23,56,72,53,1396,Public Speaking,Government,Civil Servant
+28,Female,9.72,83,70,62,1047,Programming,Technology,Data Analyst
+24,Male,7.4,61,100,85,1381,Writing,Healthcare,Doctor
+19,Female,8.41,68,66,66,1069,Public Speaking,Government,Civil Servant
+28,Female,8.39,80,86,76,1142,Public Speaking,Government,Civil Servant
+25,Female,7.53,56,98,62,1442,Data Analysis,Finance,Financial Analyst
+23,Male,8.84,62,100,50,1036,Data Analysis,Finance,Financial Analyst
+28,Male,6.94,63,97,98,1388,Programming,Technology,Data Analyst
+18,Female,7.66,60,72,51,1259,Writing,Education,Professor
+23,Male,6.46,86,80,66,1039,Writing,Healthcare,Doctor
+18,Female,8.65,77,67,74,1378,Writing,Arts,Musician
+21,Female,9.33,52,79,74,916,Writing,Healthcare,Doctor
+29,Female,6.53,94,58,59,1087,Writing,Healthcare,Doctor
+23,Female,9.86,90,64,85,1181,Public Speaking,Government,Civil Servant
+24,Female,8.25,78,86,85,1214,Writing,Arts,Musician
+28,Female,6.11,85,53,80,1318,Writing,Healthcare,Doctor
+19,Male,6.08,97,54,100,904,Programming,Technology,Data Analyst
+23,Female,8.71,66,88,97,1159,Writing,Education,Professor
+27,Male,6.76,75,57,57,1335,Public Speaking,Government,Civil Servant
+25,Female,7.79,79,63,54,1127,Writing,Healthcare,Doctor
+21,Female,8.87,56,56,80,946,Public Speaking,Government,Civil Servant
+25,Male,8.26,97,65,71,1258,Writing,Education,Professor
+25,Male,6.62,93,82,98,1306,Programming,Technology,Data Analyst
+25,Male,7.89,81,70,98,958,Programming,Technology,Data Analyst
+30,Female,8.02,88,87,57,1044,Writing,Education,Professor
+24,Male,8.71,71,88,83,1498,Writing,Arts,Musician
+20,Male,7.81,100,79,72,1085,Public Speaking,Government,Civil Servant
+20,Male,9.46,72,74,72,1255,Public Speaking,Government,Civil Servant
+29,Female,9.71,57,86,59,1407,Writing,Arts,Musician
+23,Female,6.38,50,76,81,1264,Public Speaking,Government,Civil Servant
+23,Male,7.1,59,70,94,1445,Programming,Technology,Data Analyst
+22,Male,8.33,54,54,57,1311,Writing,Arts,Musician
+26,Male,6.73,82,57,61,1236,Programming,Technology,Data Analyst
+23,Female,6.68,53,67,90,1150,Programming,Technology,Data Analyst
+22,Male,7.7,58,51,67,1405,Data Analysis,Finance,Financial Analyst
+29,Female,9.43,86,52,82,945,Writing,Arts,Musician
+27,Female,8.98,87,73,62,1204,Data Analysis,Finance,Financial Analyst
+21,Male,7.51,77,75,52,1183,Writing,Education,Professor
+30,Male,9.01,64,76,96,1489,Data Analysis,Finance,Financial Analyst
+21,Male,9.06,52,73,50,1087,Writing,Education,Professor
+30,Male,6.6,85,99,89,1168,Data Analysis,Finance,Financial Analyst
+29,Male,9.59,100,71,64,1386,Writing,Healthcare,Doctor
+26,Female,9.34,87,83,77,1332,Graphic Design,Arts,Artist
+19,Female,7.11,83,99,77,1185,Programming,Technology,Data Analyst
+24,Female,7.25,99,62,73,1064,Public Speaking,Government,Civil Servant
+26,Female,7.93,56,60,57,1059,Writing,Education,Professor
+28,Female,9.52,57,56,86,1041,Writing,Education,Professor
+28,Male,9.01,78,65,81,1115,Public Speaking,Government,Civil Servant
+21,Male,7.48,93,52,54,1077,Programming,Technology,Data Analyst
+25,Male,9.7,77,97,80,913,Writing,Education,Professor
+19,Male,7.31,62,96,81,1020,Writing,Education,Professor
+26,Male,9.87,83,59,51,1221,Graphic Design,Arts,Artist
+21,Male,9.76,93,81,71,1124,Graphic Design,Arts,Artist
+20,Female,9.32,97,88,66,1151,Writing,Arts,Musician
+19,Female,9.0,59,55,75,1344,Writing,Education,Professor
+28,Female,8.93,71,97,50,1377,Data Analysis,Finance,Financial Analyst
+22,Male,9.48,80,83,81,1431,Public Speaking,Government,Civil Servant
+21,Male,6.2,80,72,60,1243,Public Speaking,Government,Civil Servant
+23,Male,7.52,68,88,93,1037,Writing,Healthcare,Doctor
+29,Female,9.28,98,99,85,979,Programming,Technology,Data Analyst
+24,Male,6.03,80,93,60,999,Writing,Arts,Musician
+20,Female,8.76,65,96,71,1133,Programming,Technology,Data Analyst
+20,Male,9.67,56,51,84,1475,Programming,Technology,Data Analyst
+30,Female,9.92,89,67,92,1138,Writing,Healthcare,Doctor
+19,Female,7.86,87,64,96,1235,Writing,Education,Professor
+27,Female,6.46,89,81,97,1280,Data Analysis,Finance,Financial Analyst
+25,Female,8.66,97,94,77,1438,Programming,Technology,Data Analyst
+27,Female,9.23,85,78,53,1109,Writing,Healthcare,Doctor
+22,Male,7.81,77,58,88,1116,Data Analysis,Finance,Financial Analyst
+25,Female,6.14,78,58,100,1147,Writing,Arts,Musician
+18,Female,7.72,68,56,77,1090,Public Speaking,Government,Civil Servant
+21,Male,7.41,87,57,71,1377,Writing,Arts,Musician
+19,Female,9.77,62,51,72,1305,Writing,Education,Professor
+24,Male,9.55,51,73,93,927,Writing,Arts,Musician
+23,Male,9.05,63,82,95,1310,Writing,Education,Professor
+22,Male,6.08,56,86,98,1469,Writing,Arts,Musician
+20,Male,8.18,65,59,85,915,Writing,Education,Professor
+24,Female,7.4,69,60,67,1226,Writing,Arts,Musician
+26,Male,8.39,60,65,86,1308,Graphic Design,Arts,Artist
+30,Male,7.16,92,99,58,1079,Writing,Arts,Musician
+19,Female,7.75,65,75,99,1320,Writing,Healthcare,Doctor
+23,Male,8.09,87,67,66,1224,Writing,Arts,Musician
+22,Male,8.56,68,96,99,969,Writing,Education,Professor
+20,Male,7.8,72,65,73,1375,Writing,Education,Professor
+23,Male,8.43,69,96,71,1273,Programming,Technology,Data Analyst
+30,Male,8.19,56,96,70,1005,Programming,Technology,Data Analyst
+23,Female,7.89,65,74,73,1095,Graphic Design,Arts,Artist
+27,Male,6.78,74,71,59,901,Writing,Arts,Musician
+23,Female,7.62,59,82,50,1267,Writing,Education,Professor
+22,Male,8.3,56,63,58,1060,Public Speaking,Government,Civil Servant
+28,Female,7.69,94,100,51,950,Data Analysis,Finance,Financial Analyst
+18,Male,7.17,71,69,80,1471,Writing,Arts,Musician
+24,Female,9.45,79,66,82,1044,Writing,Education,Professor
+24,Male,6.87,86,92,85,1319,Public Speaking,Government,Civil Servant
+19,Male,8.02,96,75,62,1260,Public Speaking,Government,Civil Servant
+27,Male,6.57,66,78,50,1184,Graphic Design,Arts,Artist
+21,Male,8.56,66,52,58,974,Public Speaking,Government,Civil Servant
+18,Male,8.87,100,87,95,1056,Data Analysis,Finance,Financial Analyst
+22,Male,9.44,56,51,95,981,Writing,Arts,Musician
+19,Female,7.14,60,59,99,1178,Programming,Technology,Data Analyst
+26,Male,7.66,61,50,69,1469,Graphic Design,Arts,Artist
+29,Female,6.78,92,60,51,963,Programming,Technology,Data Analyst
+20,Female,8.05,87,79,53,930,Public Speaking,Government,Civil Servant
+21,Female,8.26,62,84,92,1016,Writing,Healthcare,Doctor
+19,Male,9.57,77,55,55,1259,Writing,Arts,Musician
+29,Female,7.24,72,74,97,1305,Writing,Arts,Musician
+21,Female,6.29,53,80,75,1169,Writing,Arts,Musician
+21,Female,6.13,65,77,56,1437,Writing,Healthcare,Doctor
+18,Female,6.38,96,99,95,1445,Data Analysis,Finance,Financial Analyst
+29,Female,9.81,67,77,99,933,Public Speaking,Government,Civil Servant
+18,Male,9.88,54,82,68,1310,Graphic Design,Arts,Artist
+23,Male,6.82,58,100,51,1362,Graphic Design,Arts,Artist
+29,Male,7.62,97,55,71,1341,Writing,Healthcare,Doctor
+26,Female,8.45,93,65,57,1190,Graphic Design,Arts,Artist
+24,Female,9.05,64,100,84,1456,Writing,Healthcare,Doctor
+22,Female,8.62,63,93,51,973,Writing,Education,Professor
+26,Female,7.25,94,93,50,1065,Programming,Technology,Data Analyst
+30,Male,8.25,64,57,59,1478,Data Analysis,Finance,Financial Analyst
+22,Male,6.48,96,52,65,1282,Data Analysis,Finance,Financial Analyst
+30,Female,7.8,90,62,86,919,Writing,Education,Professor
+30,Female,9.97,61,82,93,1061,Writing,Arts,Musician
+20,Female,9.13,66,61,63,1145,Data Analysis,Finance,Financial Analyst
+30,Male,8.6,63,61,78,1394,Public Speaking,Government,Civil Servant
+22,Male,6.48,78,77,96,1492,Writing,Education,Professor
+27,Female,6.2,98,88,89,1469,Writing,Healthcare,Doctor
+22,Female,6.66,58,51,71,1486,Public Speaking,Government,Civil Servant
+25,Female,8.68,73,70,69,1065,Public Speaking,Government,Civil Servant
+25,Male,6.02,83,57,76,1138,Public Speaking,Government,Civil Servant
+28,Male,8.02,54,90,83,1133,Public Speaking,Government,Civil Servant
+26,Male,7.43,70,79,61,1342,Writing,Education,Professor
+30,Female,8.66,83,80,99,1482,Writing,Healthcare,Doctor
+30,Female,7.61,52,71,88,993,Programming,Technology,Data Analyst
+20,Female,8.27,81,58,82,1463,Public Speaking,Government,Civil Servant
+22,Female,6.8,85,92,72,1123,Writing,Education,Professor
+19,Male,8.49,71,72,74,1230,Writing,Education,Professor
+25,Female,8.18,57,81,84,1043,Graphic Design,Arts,Artist
+27,Male,7.69,84,95,99,1433,Graphic Design,Arts,Artist
+19,Female,7.38,56,87,75,1240,Data Analysis,Finance,Financial Analyst
+25,Male,7.64,89,57,99,1378,Graphic Design,Arts,Artist
+30,Male,6.46,94,51,66,1025,Writing,Education,Professor
+21,Female,7.22,83,56,62,1381,Data Analysis,Finance,Financial Analyst
+20,Female,9.64,99,82,87,1083,Writing,Arts,Musician
+18,Female,8.2,53,89,65,1253,Writing,Arts,Musician
+22,Female,9.61,83,56,68,1323,Writing,Healthcare,Doctor
+28,Female,8.72,52,80,97,966,Programming,Technology,Data Analyst
+22,Male,9.15,98,82,53,1161,Public Speaking,Government,Civil Servant
+23,Female,6.52,56,85,78,1051,Writing,Healthcare,Doctor
+29,Female,6.82,71,89,79,948,Programming,Technology,Data Analyst
+23,Female,7.38,54,76,88,1413,Writing,Education,Professor
+18,Female,9.24,91,83,95,1206,Writing,Healthcare,Doctor
+18,Male,6.44,51,73,95,1242,Graphic Design,Arts,Artist
+21,Male,9.75,94,50,82,1268,Public Speaking,Government,Civil Servant
+18,Female,8.67,74,78,59,1341,Programming,Technology,Data Analyst
+24,Female,8.24,97,69,98,1182,Programming,Technology,Data Analyst
+25,Female,7.51,61,70,89,1348,Graphic Design,Arts,Artist
+27,Male,7.0,91,70,83,1180,Writing,Healthcare,Doctor
+21,Female,6.57,58,54,60,958,Writing,Arts,Musician
+18,Female,8.2,67,65,80,1014,Data Analysis,Finance,Financial Analyst
+18,Male,6.37,70,64,89,992,Writing,Arts,Musician
+18,Female,6.13,85,52,75,1104,Writing,Education,Professor
+25,Female,6.88,71,82,76,922,Graphic Design,Arts,Artist
+23,Male,6.96,89,63,57,989,Data Analysis,Finance,Financial Analyst
+25,Male,8.23,65,68,85,1142,Writing,Education,Professor
+26,Female,8.97,80,53,56,1057,Writing,Arts,Musician
+25,Female,6.07,88,67,54,1183,Writing,Healthcare,Doctor
+20,Male,7.04,84,65,55,1215,Graphic Design,Arts,Artist
+28,Female,8.13,93,93,96,960,Data Analysis,Finance,Financial Analyst
+18,Male,9.52,84,50,92,1403,Data Analysis,Finance,Financial Analyst
+22,Male,8.71,50,90,76,1258,Programming,Technology,Data Analyst
+23,Male,9.93,99,80,86,1257,Programming,Technology,Data Analyst
+25,Female,9.48,54,63,88,1347,Public Speaking,Government,Civil Servant
+19,Male,6.38,58,55,51,1397,Writing,Arts,Musician
+18,Male,9.87,68,79,58,1365,Public Speaking,Government,Civil Servant
+19,Male,8.56,69,75,100,1134,Public Speaking,Government,Civil Servant
+30,Female,8.11,55,85,68,1478,Graphic Design,Arts,Artist
+24,Male,7.26,59,84,93,1275,Programming,Technology,Data Analyst
+19,Female,7.74,89,79,78,1122,Writing,Arts,Musician
+21,Female,9.47,98,94,82,1334,Data Analysis,Finance,Financial Analyst
+24,Female,9.23,96,88,76,965,Public Speaking,Government,Civil Servant
+28,Male,6.73,80,79,99,1257,Writing,Healthcare,Doctor
+27,Male,9.81,51,78,94,1070,Public Speaking,Government,Civil Servant
+30,Female,9.16,63,70,56,1325,Graphic Design,Arts,Artist
+30,Male,6.42,65,93,81,1379,Writing,Healthcare,Doctor
+24,Female,8.12,77,92,89,1227,Data Analysis,Finance,Financial Analyst
+29,Female,7.6,94,63,85,1249,Programming,Technology,Data Analyst
+29,Male,6.42,78,77,75,1181,Writing,Education,Professor
+23,Male,7.87,88,98,53,1318,Graphic Design,Arts,Artist
+23,Female,8.86,52,59,67,1306,Data Analysis,Finance,Financial Analyst
+27,Female,8.65,95,74,74,1418,Writing,Education,Professor
+23,Male,6.27,90,87,69,1366,Writing,Arts,Musician
+23,Female,9.8,78,80,96,1294,Writing,Education,Professor
+20,Female,8.68,82,71,64,974,Writing,Arts,Musician
+29,Male,9.53,99,50,52,1084,Data Analysis,Finance,Financial Analyst
+30,Female,9.31,77,80,63,1344,Writing,Education,Professor
+23,Male,7.78,64,74,68,1183,Writing,Arts,Musician
+27,Male,6.97,66,86,88,1399,Data Analysis,Finance,Financial Analyst
+27,Female,6.32,69,75,54,1068,Public Speaking,Government,Civil Servant
+23,Female,8.41,94,76,88,1090,Public Speaking,Government,Civil Servant
+21,Male,8.08,64,57,95,1174,Graphic Design,Arts,Artist
+20,Female,7.53,62,73,56,1475,Graphic Design,Arts,Artist
+25,Male,6.97,56,82,66,1439,Writing,Education,Professor
+18,Female,6.27,71,91,51,1182,Writing,Healthcare,Doctor
+23,Female,8.05,69,63,87,940,Programming,Technology,Data Analyst
+29,Male,8.95,53,82,94,1009,Writing,Arts,Musician
+18,Female,7.11,74,67,61,1212,Data Analysis,Finance,Financial Analyst
+22,Male,8.17,80,70,99,1202,Programming,Technology,Data Analyst
+21,Male,9.86,95,57,69,984,Public Speaking,Government,Civil Servant
+22,Female,8.54,98,73,79,1181,Writing,Healthcare,Doctor
+27,Female,8.96,79,60,63,1344,Programming,Technology,Data Analyst
+19,Male,7.84,54,67,81,915,Writing,Healthcare,Doctor
+25,Female,8.57,99,53,66,1437,Writing,Education,Professor
+30,Female,6.29,56,78,60,1173,Public Speaking,Government,Civil Servant
+25,Male,7.02,76,72,65,1180,Graphic Design,Arts,Artist
+19,Male,7.0,52,50,55,1043,Writing,Healthcare,Doctor
+20,Female,7.43,69,83,57,1371,Writing,Arts,Musician
+24,Female,9.95,94,64,54,1046,Writing,Education,Professor
+21,Female,6.17,79,60,55,974,Programming,Technology,Data Analyst
+22,Female,8.53,91,77,53,1048,Writing,Healthcare,Doctor
+24,Female,9.39,69,52,75,1053,Public Speaking,Government,Civil Servant
+29,Female,8.51,54,78,93,1467,Writing,Arts,Musician
+22,Female,6.39,100,66,65,1345,Writing,Healthcare,Doctor
+30,Male,8.96,50,86,82,1299,Writing,Healthcare,Doctor
+26,Male,8.69,51,54,100,1148,Writing,Healthcare,Doctor
+18,Male,7.16,89,50,61,1266,Writing,Education,Professor
+23,Male,6.24,85,91,96,982,Writing,Healthcare,Doctor
+30,Male,9.91,88,53,57,1253,Programming,Technology,Data Analyst
+30,Male,7.27,75,60,76,1478,Data Analysis,Finance,Financial Analyst
+23,Female,6.41,81,70,63,1454,Public Speaking,Government,Civil Servant
+23,Female,9.65,76,88,91,909,Programming,Technology,Data Analyst
+22,Male,7.35,74,64,56,1491,Programming,Technology,Data Analyst
+27,Male,6.98,81,99,94,1496,Data Analysis,Finance,Financial Analyst
+24,Male,8.65,67,85,98,979,Writing,Arts,Musician
+27,Male,8.34,92,66,61,1431,Writing,Education,Professor
+20,Female,7.67,54,94,57,1207,Writing,Healthcare,Doctor
+20,Male,9.19,97,81,91,1092,Writing,Arts,Musician
+28,Male,7.53,73,60,74,1392,Writing,Arts,Musician
+24,Female,7.71,65,86,100,1018,Writing,Healthcare,Doctor
+30,Male,6.11,93,65,66,966,Writing,Healthcare,Doctor
+29,Female,9.99,82,75,94,1157,Writing,Arts,Musician
+28,Male,6.8,80,95,97,1293,Writing,Healthcare,Doctor
+29,Male,7.06,96,90,83,1426,Writing,Arts,Musician
+22,Female,8.16,70,77,67,1035,Writing,Education,Professor
+22,Male,8.47,77,89,67,1262,Writing,Healthcare,Doctor
+19,Female,6.45,54,74,55,1150,Programming,Technology,Data Analyst
+22,Female,8.78,97,86,71,1241,Writing,Arts,Musician
+22,Female,6.72,51,96,57,1122,Writing,Arts,Musician
+30,Male,9.35,88,62,59,1378,Writing,Healthcare,Doctor
+24,Female,9.63,96,76,82,1268,Writing,Healthcare,Doctor
+18,Female,9.97,68,96,97,1215,Writing,Education,Professor
+19,Female,8.84,75,77,92,1159,Writing,Arts,Musician
+22,Female,8.28,60,67,90,1338,Graphic Design,Arts,Artist
+24,Female,8.51,52,58,86,1476,Writing,Healthcare,Doctor
+19,Male,7.0,88,66,78,1028,Writing,Healthcare,Doctor
+23,Male,9.67,66,83,83,947,Writing,Education,Professor
+28,Male,8.45,92,75,64,995,Writing,Healthcare,Doctor
+20,Male,8.12,54,74,82,1294,Data Analysis,Finance,Financial Analyst
+19,Male,7.21,86,53,90,1434,Writing,Education,Professor
+23,Female,8.58,59,67,85,1092,Writing,Arts,Musician
+19,Male,7.28,66,61,86,1301,Public Speaking,Government,Civil Servant
+27,Female,7.43,58,87,89,1424,Programming,Technology,Data Analyst
+25,Male,8.98,75,51,81,1010,Graphic Design,Arts,Artist
+25,Male,9.23,78,71,58,1465,Programming,Technology,Data Analyst
+19,Male,9.83,89,51,86,1375,Data Analysis,Finance,Financial Analyst
+21,Female,8.99,63,85,84,1186,Writing,Arts,Musician
+23,Male,8.73,66,65,70,1472,Programming,Technology,Data Analyst
+27,Female,8.66,61,96,96,1395,Data Analysis,Finance,Financial Analyst
+27,Male,6.85,72,53,86,1189,Writing,Healthcare,Doctor
+26,Male,6.58,54,75,80,1288,Graphic Design,Arts,Artist
+23,Female,8.14,80,98,98,1212,Data Analysis,Finance,Financial Analyst
+26,Female,7.77,79,94,82,1304,Writing,Healthcare,Doctor
+29,Male,7.06,72,84,59,936,Public Speaking,Government,Civil Servant
+28,Female,6.2,69,90,77,1432,Programming,Technology,Data Analyst
+20,Male,7.85,93,98,73,1497,Writing,Education,Professor
+22,Female,6.34,92,72,97,1245,Graphic Design,Arts,Artist
+28,Female,8.65,57,53,86,1489,Writing,Education,Professor
+28,Female,8.86,91,96,97,1165,Programming,Technology,Data Analyst
+27,Male,9.86,79,95,62,1380,Writing,Healthcare,Doctor
+29,Female,9.0,67,62,67,1413,Writing,Arts,Musician
+23,Male,6.08,61,86,82,953,Writing,Healthcare,Doctor
+27,Female,7.31,71,86,52,1193,Graphic Design,Arts,Artist
+29,Male,8.73,82,70,55,1343,Writing,Education,Professor
+23,Female,7.99,50,83,87,1373,Writing,Education,Professor
+27,Male,8.59,82,84,65,1319,Graphic Design,Arts,Artist
+24,Female,7.5,75,88,92,1129,Writing,Arts,Musician
+26,Male,6.28,55,57,88,1490,Programming,Technology,Data Analyst
+26,Male,7.11,94,92,78,1445,Data Analysis,Finance,Financial Analyst
+19,Male,8.15,53,53,98,930,Public Speaking,Government,Civil Servant
+23,Male,9.8,80,55,68,1071,Writing,Healthcare,Doctor
+25,Female,8.38,52,96,65,1347,Writing,Education,Professor
+24,Female,7.1,64,58,79,1456,Writing,Education,Professor
+26,Female,7.43,66,93,98,1500,Graphic Design,Arts,Artist
+24,Male,7.94,79,96,78,1111,Writing,Education,Professor
+28,Male,6.81,77,52,65,1005,Writing,Arts,Musician
+23,Male,8.06,78,73,72,978,Writing,Healthcare,Doctor
+21,Male,8.57,98,70,54,1396,Writing,Healthcare,Doctor
+25,Male,8.04,85,79,66,1161,Public Speaking,Government,Civil Servant
+29,Male,6.87,83,57,54,1186,Data Analysis,Finance,Financial Analyst
+28,Female,9.89,56,89,56,1352,Writing,Arts,Musician
+30,Female,8.97,64,61,75,1391,Data Analysis,Finance,Financial Analyst
+22,Female,8.98,77,87,85,1359,Writing,Arts,Musician
+24,Male,9.47,83,75,71,1157,Graphic Design,Arts,Artist
+30,Male,6.53,53,62,51,1433,Writing,Healthcare,Doctor
+27,Male,8.2,85,81,52,1267,Data Analysis,Finance,Financial Analyst
+25,Female,8.06,60,51,62,1163,Writing,Healthcare,Doctor
+28,Male,9.21,65,65,55,1038,Writing,Healthcare,Doctor
+25,Male,8.05,55,50,85,1475,Writing,Education,Professor
+30,Female,9.66,53,62,69,1182,Programming,Technology,Data Analyst
+26,Male,9.57,79,80,62,1413,Data Analysis,Finance,Financial Analyst
+21,Female,7.4,75,70,64,1223,Public Speaking,Government,Civil Servant
+24,Female,8.83,92,82,93,1097,Programming,Technology,Data Analyst
+27,Male,7.39,70,60,75,1420,Programming,Technology,Data Analyst
+24,Female,7.52,76,67,51,1308,Writing,Healthcare,Doctor
+18,Male,6.11,79,69,99,944,Writing,Arts,Musician
+18,Female,8.57,64,89,58,1174,Public Speaking,Government,Civil Servant
+22,Female,6.22,56,64,91,1152,Programming,Technology,Data Analyst
+21,Female,8.65,79,67,60,1464,Programming,Technology,Data Analyst
+20,Female,6.35,90,81,73,1338,Data Analysis,Finance,Financial Analyst
+24,Female,8.15,94,66,76,1027,Data Analysis,Finance,Financial Analyst
+19,Female,7.32,66,77,65,1286,Programming,Technology,Data Analyst
+29,Male,7.43,66,70,78,1246,Programming,Technology,Data Analyst
+25,Male,7.5,68,86,73,1054,Writing,Arts,Musician
+28,Female,7.51,74,72,72,1151,Graphic Design,Arts,Artist
+29,Male,8.53,75,77,66,1079,Writing,Education,Professor
+29,Female,6.28,87,93,79,1341,Writing,Healthcare,Doctor
+19,Male,9.76,76,65,70,901,Writing,Education,Professor
+30,Female,6.01,86,98,56,1386,Data Analysis,Finance,Financial Analyst
+28,Female,7.63,90,63,69,1085,Programming,Technology,Data Analyst
+30,Male,6.81,63,97,97,1422,Programming,Technology,Data Analyst
+23,Female,6.65,97,95,63,1380,Writing,Education,Professor
+19,Male,9.31,93,59,50,1310,Writing,Arts,Musician
+22,Female,7.2,51,88,77,1420,Writing,Arts,Musician
+21,Male,6.26,55,63,68,1456,Writing,Education,Professor
+24,Female,8.93,55,58,84,1351,Writing,Education,Professor
+30,Male,9.48,82,97,54,1488,Programming,Technology,Data Analyst
+25,Male,7.25,95,75,64,1387,Data Analysis,Finance,Financial Analyst
+27,Male,6.78,99,93,72,1071,Writing,Arts,Musician
+27,Female,9.68,88,75,71,929,Public Speaking,Government,Civil Servant
+25,Female,6.6,65,63,83,1109,Writing,Arts,Musician
+27,Female,8.59,89,98,56,1013,Writing,Education,Professor
+19,Male,6.91,72,95,85,1183,Writing,Education,Professor
+30,Male,9.44,82,65,85,980,Graphic Design,Arts,Artist
+22,Female,6.91,75,77,57,1162,Writing,Healthcare,Doctor
+26,Male,6.36,65,81,69,1089,Writing,Arts,Musician
+26,Female,6.32,76,81,56,1212,Data Analysis,Finance,Financial Analyst
+20,Male,8.9,73,69,56,951,Public Speaking,Government,Civil Servant
+23,Female,7.25,82,71,95,1204,Programming,Technology,Data Analyst
+18,Female,7.5,56,61,67,1177,Writing,Education,Professor
+21,Female,8.03,70,66,59,928,Data Analysis,Finance,Financial Analyst
+30,Female,9.55,86,81,82,1163,Public Speaking,Government,Civil Servant
+28,Male,8.1,62,86,61,1211,Public Speaking,Government,Civil Servant
+28,Male,6.35,91,62,90,1326,Writing,Education,Professor
+27,Male,8.18,59,82,83,1364,Writing,Education,Professor
+25,Female,6.81,64,70,50,1136,Writing,Healthcare,Doctor
+25,Female,6.99,87,94,71,927,Data Analysis,Finance,Financial Analyst
+28,Male,9.49,78,83,82,1315,Graphic Design,Arts,Artist
+18,Female,9.5,79,68,56,1415,Writing,Education,Professor
+26,Female,7.62,56,96,83,1109,Programming,Technology,Data Analyst
+25,Female,7.64,62,65,92,953,Writing,Healthcare,Doctor
+22,Female,7.55,99,52,58,1400,Writing,Education,Professor
+26,Male,8.56,80,52,66,1472,Writing,Healthcare,Doctor
+21,Male,7.17,95,62,99,913,Writing,Arts,Musician
+27,Male,9.13,70,97,72,1287,Writing,Healthcare,Doctor
+29,Male,7.54,61,53,89,908,Data Analysis,Finance,Financial Analyst
+27,Male,6.59,56,85,89,1437,Writing,Healthcare,Doctor
+21,Male,7.75,54,50,55,1155,Writing,Arts,Musician
+26,Male,8.24,76,60,88,1286,Graphic Design,Arts,Artist
+24,Male,8.43,62,57,86,1007,Public Speaking,Government,Civil Servant
+20,Male,7.61,78,72,73,1252,Public Speaking,Government,Civil Servant
+26,Male,7.89,63,97,70,1388,Writing,Education,Professor
+30,Female,8.69,96,65,69,1307,Programming,Technology,Data Analyst
+29,Male,8.46,85,99,71,1041,Programming,Technology,Data Analyst
+30,Female,9.49,86,100,70,1491,Writing,Arts,Musician
+26,Female,8.35,85,63,93,936,Writing,Education,Professor
+21,Female,8.96,66,79,96,1058,Graphic Design,Arts,Artist
+27,Female,8.46,66,100,58,1020,Programming,Technology,Data Analyst
+30,Female,8.94,98,82,72,1286,Writing,Arts,Musician
+27,Female,9.51,82,51,68,1472,Writing,Arts,Musician
+19,Male,6.62,52,56,83,982,Public Speaking,Government,Civil Servant
+19,Female,6.14,91,58,86,1174,Programming,Technology,Data Analyst
+26,Male,6.26,54,50,52,1400,Programming,Technology,Data Analyst
+18,Female,8.74,81,65,81,1391,Public Speaking,Government,Civil Servant
+21,Female,6.4,52,87,91,1304,Writing,Education,Professor
+27,Female,6.98,97,99,94,1084,Writing,Arts,Musician
+18,Male,6.64,73,69,68,939,Writing,Education,Professor
+19,Male,7.97,60,95,81,1383,Programming,Technology,Data Analyst
+29,Male,6.4,56,93,70,964,Writing,Healthcare,Doctor
+30,Male,7.63,75,73,56,1142,Graphic Design,Arts,Artist
+24,Female,8.4,55,63,64,1470,Writing,Arts,Musician
+21,Female,8.91,64,92,54,1434,Data Analysis,Finance,Financial Analyst
+22,Female,7.56,60,69,52,1299,Public Speaking,Government,Civil Servant
+20,Male,7.79,87,71,93,1201,Public Speaking,Government,Civil Servant
+22,Female,8.63,81,80,87,1153,Writing,Arts,Musician
+30,Male,8.02,58,84,94,1211,Writing,Education,Professor
+26,Female,9.51,87,70,85,1174,Writing,Arts,Musician
+19,Male,9.67,75,91,83,1331,Writing,Healthcare,Doctor
+28,Male,7.65,57,59,83,968,Data Analysis,Finance,Financial Analyst
+19,Female,6.87,54,50,70,1067,Public Speaking,Government,Civil Servant
+29,Male,7.32,61,81,85,1112,Public Speaking,Government,Civil Servant
+30,Male,6.91,67,59,89,1068,Writing,Arts,Musician
+22,Female,7.54,88,76,70,952,Writing,Healthcare,Doctor
+18,Male,9.18,71,51,78,1397,Writing,Education,Professor
+18,Female,7.36,89,96,81,1359,Writing,Education,Professor
+19,Female,6.85,91,94,77,1478,Public Speaking,Government,Civil Servant
+19,Female,6.27,88,92,55,1033,Public Speaking,Government,Civil Servant
+22,Female,7.23,68,75,58,1381,Writing,Arts,Musician
+19,Male,9.72,88,81,69,1328,Data Analysis,Finance,Financial Analyst
+27,Male,7.22,77,99,69,960,Writing,Healthcare,Doctor
+23,Female,7.26,50,79,61,1217,Graphic Design,Arts,Artist
+28,Female,6.8,92,54,65,1179,Programming,Technology,Data Analyst
+21,Male,6.75,50,91,56,1340,Writing,Education,Professor
+25,Female,6.59,71,51,77,1219,Writing,Arts,Musician
+30,Male,6.86,76,84,69,900,Graphic Design,Arts,Artist
+24,Female,6.64,72,93,79,1091,Public Speaking,Government,Civil Servant
+28,Male,6.5,52,78,61,1287,Writing,Education,Professor
+30,Female,6.6,81,61,70,965,Graphic Design,Arts,Artist
+18,Female,7.05,81,55,75,1235,Writing,Healthcare,Doctor
+23,Female,6.96,66,77,88,1214,Writing,Education,Professor
+26,Male,7.3,81,54,82,988,Public Speaking,Government,Civil Servant
+25,Male,9.35,79,52,88,1394,Programming,Technology,Data Analyst
+21,Male,8.45,96,59,63,1355,Writing,Healthcare,Doctor
+20,Male,7.4,68,99,59,1134,Writing,Education,Professor
+29,Female,9.16,69,68,94,1150,Public Speaking,Government,Civil Servant
+22,Male,8.09,75,65,58,1428,Writing,Education,Professor
+19,Female,8.19,59,93,74,1461,Writing,Education,Professor
+29,Male,7.89,50,82,76,1274,Programming,Technology,Data Analyst
+29,Male,6.27,96,64,77,949,Writing,Arts,Musician
+18,Female,6.18,64,90,55,1386,Programming,Technology,Data Analyst
+28,Male,9.21,66,68,83,1463,Data Analysis,Finance,Financial Analyst
+19,Female,8.97,85,94,85,1141,Programming,Technology,Data Analyst
+22,Female,6.68,76,61,97,1281,Public Speaking,Government,Civil Servant
+18,Female,6.31,85,70,73,1310,Public Speaking,Government,Civil Servant
+25,Female,6.4,51,85,60,1433,Data Analysis,Finance,Financial Analyst
+26,Male,7.04,86,53,88,900,Graphic Design,Arts,Artist
+27,Female,7.3,72,92,74,1104,Writing,Healthcare,Doctor
+21,Female,6.61,61,76,54,1224,Graphic Design,Arts,Artist
+26,Male,7.52,56,94,53,1224,Programming,Technology,Data Analyst
+24,Male,7.36,77,74,85,942,Public Speaking,Government,Civil Servant
+28,Female,9.64,60,76,70,1027,Writing,Education,Professor
+24,Male,7.27,63,80,62,1035,Public Speaking,Government,Civil Servant
+30,Female,6.73,88,53,51,902,Writing,Education,Professor
+22,Female,7.68,75,89,91,1161,Public Speaking,Government,Civil Servant
+27,Male,9.57,82,51,84,1375,Data Analysis,Finance,Financial Analyst
+30,Male,6.16,96,86,52,1487,Graphic Design,Arts,Artist
+23,Male,6.86,64,74,62,1018,Public Speaking,Government,Civil Servant
+23,Female,8.53,55,73,61,1086,Data Analysis,Finance,Financial Analyst
+23,Female,9.4,56,87,91,1301,Public Speaking,Government,Civil Servant
+23,Female,7.97,55,77,67,1412,Writing,Healthcare,Doctor
+30,Female,6.65,90,57,99,910,Writing,Arts,Musician
+28,Male,9.62,58,57,94,1461,Writing,Arts,Musician
+21,Female,8.11,63,75,65,1457,Writing,Education,Professor
+26,Male,6.35,67,95,83,961,Writing,Healthcare,Doctor
+22,Female,9.81,76,74,74,1183,Data Analysis,Finance,Financial Analyst
+25,Male,8.65,59,94,100,1318,Data Analysis,Finance,Financial Analyst
+27,Male,9.58,82,93,50,1163,Public Speaking,Government,Civil Servant
+23,Female,6.41,81,64,63,1193,Writing,Arts,Musician
+18,Female,9.61,94,62,73,1122,Data Analysis,Finance,Financial Analyst
+28,Female,9.38,76,61,63,1300,Graphic Design,Arts,Artist
+20,Male,9.63,89,74,91,958,Writing,Education,Professor
+19,Male,7.27,80,88,92,1291,Writing,Healthcare,Doctor
+27,Female,6.98,75,88,100,1266,Writing,Healthcare,Doctor
+28,Male,9.18,87,69,79,1229,Public Speaking,Government,Civil Servant
+22,Male,7.09,74,78,79,1475,Programming,Technology,Data Analyst
+28,Male,7.83,92,73,61,1411,Writing,Healthcare,Doctor
+21,Male,8.61,53,77,58,1389,Writing,Education,Professor
+20,Female,6.35,90,65,70,1309,Writing,Healthcare,Doctor
+30,Female,9.32,81,94,96,968,Programming,Technology,Data Analyst
+24,Female,6.9,71,53,80,1112,Writing,Education,Professor
+19,Female,9.53,80,66,88,908,Writing,Education,Professor
+24,Male,8.68,77,59,52,1081,Writing,Arts,Musician
+19,Male,6.88,87,50,83,1336,Public Speaking,Government,Civil Servant
+20,Male,8.02,71,85,63,963,Writing,Arts,Musician
+30,Female,7.58,65,64,94,1274,Writing,Healthcare,Doctor
+24,Female,8.81,52,91,58,1165,Writing,Education,Professor
+29,Female,9.15,81,58,64,1341,Writing,Arts,Musician
+18,Male,6.09,74,81,70,961,Data Analysis,Finance,Financial Analyst
+29,Male,9.96,86,94,78,1239,Programming,Technology,Data Analyst
+23,Female,8.61,94,92,98,915,Graphic Design,Arts,Artist
+25,Female,9.09,77,64,87,944,Data Analysis,Finance,Financial Analyst
+29,Female,7.4,87,71,61,1302,Data Analysis,Finance,Financial Analyst
+23,Male,7.11,67,58,51,1375,Writing,Education,Professor
+25,Female,9.51,74,54,65,901,Data Analysis,Finance,Financial Analyst
+18,Female,8.61,56,87,70,1294,Writing,Education,Professor
+25,Male,6.37,84,85,67,1047,Writing,Healthcare,Doctor
+20,Female,7.97,88,62,53,1293,Graphic Design,Arts,Artist
+28,Male,9.83,89,51,95,1251,Programming,Technology,Data Analyst
+23,Female,8.66,83,54,60,1474,Public Speaking,Government,Civil Servant
+23,Male,8.37,63,84,52,914,Public Speaking,Government,Civil Servant
+22,Male,8.84,75,97,52,1113,Writing,Education,Professor
+22,Male,7.29,90,94,85,1267,Data Analysis,Finance,Financial Analyst
+28,Female,8.05,100,52,54,1093,Graphic Design,Arts,Artist
+24,Female,7.19,63,87,85,1162,Writing,Education,Professor
+18,Female,8.62,83,98,94,1320,Writing,Healthcare,Doctor
+29,Female,6.85,56,61,94,1465,Public Speaking,Government,Civil Servant
+23,Female,9.65,78,88,88,1103,Public Speaking,Government,Civil Servant
+24,Male,7.38,82,91,92,905,Writing,Healthcare,Doctor
+28,Male,6.91,55,79,93,1157,Writing,Arts,Musician
+26,Female,6.12,55,100,83,1375,Public Speaking,Government,Civil Servant
+25,Female,9.89,100,51,79,1412,Public Speaking,Government,Civil Servant
+26,Male,7.53,87,79,64,1123,Writing,Arts,Musician
+26,Male,7.21,65,70,92,1361,Public Speaking,Government,Civil Servant
+29,Male,7.38,96,55,55,1250,Writing,Education,Professor
+30,Male,7.02,72,96,80,1356,Data Analysis,Finance,Financial Analyst
+20,Female,8.17,95,70,63,925,Programming,Technology,Data Analyst
+30,Male,6.65,74,73,91,1430,Programming,Technology,Data Analyst
+29,Male,9.59,82,57,98,1174,Writing,Education,Professor
+30,Male,6.74,88,99,72,1247,Data Analysis,Finance,Financial Analyst
+27,Male,8.06,53,71,62,1109,Writing,Healthcare,Doctor
+29,Female,8.59,60,59,61,1485,Writing,Healthcare,Doctor
+28,Male,9.16,91,77,67,1322,Data Analysis,Finance,Financial Analyst
+18,Female,7.73,57,68,55,947,Writing,Arts,Musician
+22,Female,8.03,75,71,78,965,Graphic Design,Arts,Artist
+22,Female,9.59,67,96,92,1403,Public Speaking,Government,Civil Servant
+26,Female,6.89,84,57,58,983,Writing,Education,Professor
+24,Female,8.53,65,90,88,1394,Programming,Technology,Data Analyst
+30,Male,9.23,90,74,63,1391,Writing,Arts,Musician
+25,Male,7.92,50,91,56,1199,Public Speaking,Government,Civil Servant
+26,Female,6.11,81,52,82,1251,Writing,Arts,Musician
+19,Female,7.62,78,71,94,981,Graphic Design,Arts,Artist
+28,Female,6.31,58,81,90,1351,Public Speaking,Government,Civil Servant
+26,Female,6.97,90,87,77,992,Programming,Technology,Data Analyst
+21,Male,9.11,80,85,96,1046,Programming,Technology,Data Analyst
+26,Male,7.65,88,76,94,1014,Graphic Design,Arts,Artist
+20,Male,9.19,92,81,86,1270,Graphic Design,Arts,Artist
+25,Male,8.49,62,60,56,1176,Programming,Technology,Data Analyst
+26,Male,8.7,68,64,100,1381,Writing,Arts,Musician
+27,Male,6.38,95,68,51,1150,Public Speaking,Government,Civil Servant
+25,Male,9.93,97,61,65,1184,Programming,Technology,Data Analyst
+28,Male,9.7,70,69,63,1455,Writing,Education,Professor
+18,Female,6.52,92,86,58,1114,Writing,Arts,Musician
+23,Female,9.09,83,87,56,1190,Writing,Healthcare,Doctor
+26,Female,7.73,66,88,61,1057,Writing,Healthcare,Doctor
+18,Female,6.7,80,59,73,1183,Writing,Healthcare,Doctor
+30,Male,6.38,85,77,56,1051,Public Speaking,Government,Civil Servant
+19,Male,8.95,100,88,51,1239,Writing,Healthcare,Doctor
+24,Male,7.72,78,81,100,984,Writing,Education,Professor
+21,Female,6.82,83,91,87,957,Public Speaking,Government,Civil Servant
+24,Female,8.29,91,75,88,1299,Programming,Technology,Data Analyst
+27,Male,9.49,50,70,85,952,Writing,Education,Professor
+25,Male,9.52,72,75,55,984,Public Speaking,Government,Civil Servant
+28,Female,8.96,66,53,95,1390,Programming,Technology,Data Analyst
+22,Male,9.04,57,73,72,1102,Public Speaking,Government,Civil Servant
+18,Male,7.42,89,78,62,1309,Programming,Technology,Data Analyst
+22,Male,9.16,97,51,91,1380,Graphic Design,Arts,Artist
+29,Male,8.51,89,60,98,1495,Writing,Arts,Musician
+18,Female,9.41,83,76,100,1299,Data Analysis,Finance,Financial Analyst
+18,Male,8.93,77,73,52,1190,Writing,Arts,Musician
+28,Male,8.29,94,83,53,1255,Public Speaking,Government,Civil Servant
+22,Female,6.67,83,70,57,1028,Writing,Arts,Musician
+21,Female,9.31,77,71,98,1124,Writing,Arts,Musician
+24,Female,7.69,65,77,86,1156,Writing,Education,Professor
+20,Male,9.99,73,68,59,1229,Public Speaking,Government,Civil Servant
+20,Male,7.19,94,86,65,1035,Data Analysis,Finance,Financial Analyst
+22,Male,7.3,75,82,85,940,Graphic Design,Arts,Artist
+28,Female,6.57,71,77,50,929,Graphic Design,Arts,Artist
+21,Female,6.07,91,57,85,906,Writing,Healthcare,Doctor
+30,Female,6.32,50,98,99,1279,Public Speaking,Government,Civil Servant
+29,Male,8.28,63,55,98,1191,Writing,Arts,Musician
+18,Female,6.45,90,73,82,1030,Data Analysis,Finance,Financial Analyst
+26,Male,7.25,72,79,95,1358,Writing,Education,Professor
+18,Male,8.25,90,52,78,1019,Graphic Design,Arts,Artist
+30,Female,7.68,72,58,82,1269,Programming,Technology,Data Analyst
+29,Female,6.59,70,91,83,979,Public Speaking,Government,Civil Servant
+30,Male,8.99,74,76,55,1445,Public Speaking,Government,Civil Servant
+18,Male,8.47,100,93,79,1058,Programming,Technology,Data Analyst
+23,Female,9.59,59,56,58,1038,Data Analysis,Finance,Financial Analyst
+23,Female,7.62,62,56,92,1184,Writing,Arts,Musician
+22,Male,7.07,93,77,82,1168,Public Speaking,Government,Civil Servant
+25,Female,7.3,77,60,74,1019,Graphic Design,Arts,Artist
+20,Male,8.58,87,59,79,1008,Data Analysis,Finance,Financial Analyst
+24,Female,7.62,78,70,96,1244,Writing,Arts,Musician
+26,Male,9.25,55,53,84,1007,Public Speaking,Government,Civil Servant
+21,Female,9.68,88,65,61,1119,Writing,Education,Professor
+22,Female,6.36,57,84,77,1233,Writing,Healthcare,Doctor
+26,Male,7.87,98,77,50,1466,Programming,Technology,Data Analyst
+28,Male,7.89,68,75,76,1012,Public Speaking,Government,Civil Servant
+18,Male,6.09,65,72,74,1049,Writing,Education,Professor
+20,Male,6.76,71,50,75,1169,Public Speaking,Government,Civil Servant
+20,Male,8.64,87,73,84,1380,Writing,Healthcare,Doctor
+18,Male,8.8,60,97,97,992,Writing,Healthcare,Doctor
+29,Male,6.2,71,79,92,989,Writing,Education,Professor
+23,Male,8.4,73,89,64,1105,Graphic Design,Arts,Artist
+20,Female,6.32,64,84,77,1119,Writing,Healthcare,Doctor
+27,Female,7.39,77,84,59,1096,Programming,Technology,Data Analyst
+23,Female,6.79,58,73,78,1120,Programming,Technology,Data Analyst
+22,Male,9.59,70,62,65,1476,Writing,Education,Professor
+27,Male,9.1,60,76,71,1054,Graphic Design,Arts,Artist
+24,Female,6.09,86,65,80,1105,Writing,Healthcare,Doctor
+18,Male,6.4,62,85,84,972,Graphic Design,Arts,Artist
+25,Male,8.69,59,50,55,910,Writing,Healthcare,Doctor
+29,Male,9.46,61,82,64,987,Public Speaking,Government,Civil Servant
+19,Male,9.49,89,79,68,1385,Writing,Arts,Musician
+30,Female,7.74,98,68,77,1487,Writing,Education,Professor
+22,Female,8.8,54,65,94,943,Public Speaking,Government,Civil Servant
+25,Male,9.67,76,56,50,1085,Graphic Design,Arts,Artist
+30,Male,7.1,77,90,50,1313,Programming,Technology,Data Analyst
+28,Male,7.55,67,94,85,1118,Public Speaking,Government,Civil Servant
+20,Male,6.13,82,54,61,1226,Writing,Arts,Musician
+26,Female,8.11,57,91,90,986,Public Speaking,Government,Civil Servant
+18,Male,7.37,81,52,77,1000,Public Speaking,Government,Civil Servant
+20,Female,9.34,93,76,94,997,Writing,Education,Professor
+29,Male,7.0,85,77,67,983,Data Analysis,Finance,Financial Analyst
+23,Male,6.91,62,94,84,1208,Data Analysis,Finance,Financial Analyst
+26,Female,9.31,62,64,62,922,Writing,Education,Professor
+25,Male,7.87,73,63,69,1411,Writing,Healthcare,Doctor
+25,Female,9.2,69,50,59,1097,Data Analysis,Finance,Financial Analyst
+23,Female,8.59,94,55,58,1017,Writing,Arts,Musician
+22,Male,8.08,63,71,98,1160,Writing,Education,Professor
+19,Male,8.63,50,90,57,1187,Writing,Healthcare,Doctor
+21,Male,7.54,77,87,95,1014,Writing,Arts,Musician
+21,Female,8.7,78,86,56,929,Writing,Education,Professor
+28,Male,6.78,75,78,95,1280,Writing,Arts,Musician
+30,Male,7.58,52,81,50,1484,Public Speaking,Government,Civil Servant
+26,Female,7.8,93,86,71,987,Public Speaking,Government,Civil Servant
+21,Male,7.61,73,94,82,1269,Data Analysis,Finance,Financial Analyst
+29,Female,9.29,78,72,69,1181,Data Analysis,Finance,Financial Analyst
+19,Female,9.86,92,78,55,1402,Programming,Technology,Data Analyst
+29,Male,7.42,76,62,87,1338,Writing,Education,Professor
+25,Female,7.09,89,62,53,1200,Writing,Education,Professor
+28,Female,8.96,68,85,100,1358,Writing,Arts,Musician
+18,Male,7.89,50,67,89,1112,Writing,Arts,Musician
+29,Female,9.31,93,67,56,1002,Public Speaking,Government,Civil Servant
+25,Female,7.16,67,52,57,1146,Writing,Healthcare,Doctor
+19,Female,9.36,79,70,86,1019,Writing,Healthcare,Doctor
+30,Male,9.29,95,95,51,967,Writing,Arts,Musician
+20,Male,8.6,52,59,72,1317,Graphic Design,Arts,Artist
+18,Male,9.69,84,64,73,1314,Writing,Education,Professor
+28,Male,7.19,95,82,87,1254,Writing,Education,Professor
+18,Female,7.1,64,54,74,1225,Writing,Arts,Musician
+29,Female,9.13,59,52,72,954,Programming,Technology,Data Analyst
+20,Male,8.65,58,80,55,1132,Writing,Arts,Musician
+18,Male,9.06,69,74,74,1021,Writing,Education,Professor
+27,Female,9.31,54,54,73,1303,Writing,Education,Professor
+25,Male,9.92,80,94,54,1325,Programming,Technology,Data Analyst
+24,Female,9.59,58,55,67,1263,Writing,Education,Professor
+24,Female,8.94,95,78,70,936,Public Speaking,Government,Civil Servant
+24,Male,9.78,72,83,76,1010,Writing,Education,Professor
+28,Female,6.29,65,69,78,970,Programming,Technology,Data Analyst
+24,Male,8.64,78,86,85,1455,Writing,Healthcare,Doctor
+29,Female,9.48,79,68,66,1499,Graphic Design,Arts,Artist
+23,Female,6.87,85,77,92,1072,Graphic Design,Arts,Artist
+23,Male,9.43,80,88,89,1299,Writing,Healthcare,Doctor
+27,Male,6.28,88,61,91,1123,Writing,Education,Professor
+26,Male,7.1,92,61,92,1281,Public Speaking,Government,Civil Servant
+24,Male,7.64,84,51,83,1289,Programming,Technology,Data Analyst
+20,Female,6.95,58,57,50,1438,Programming,Technology,Data Analyst
+21,Female,7.8,69,61,91,1200,Writing,Healthcare,Doctor
+30,Male,9.25,77,69,82,902,Data Analysis,Finance,Financial Analyst
+26,Female,6.23,58,78,86,1124,Writing,Healthcare,Doctor
+23,Female,8.39,98,74,69,1138,Writing,Arts,Musician
+26,Female,9.06,63,68,95,1284,Programming,Technology,Data Analyst
+20,Female,8.83,67,67,58,1449,Writing,Education,Professor
+30,Male,6.68,64,56,96,1092,Writing,Healthcare,Doctor
+22,Male,6.02,71,54,60,1164,Writing,Arts,Musician
+24,Male,7.32,51,69,88,1267,Programming,Technology,Data Analyst
+24,Female,6.2,98,72,60,1349,Writing,Education,Professor
+21,Male,6.02,76,90,97,978,Writing,Arts,Musician
+24,Male,7.6,86,84,65,1414,Writing,Education,Professor
+29,Male,7.18,55,59,53,901,Data Analysis,Finance,Financial Analyst
+27,Female,7.08,55,64,73,1044,Programming,Technology,Data Analyst
+20,Male,8.04,95,82,55,917,Writing,Healthcare,Doctor
+23,Male,9.41,52,52,96,1000,Programming,Technology,Data Analyst
+27,Female,7.56,79,88,68,1020,Public Speaking,Government,Civil Servant
+30,Female,6.15,56,87,81,984,Writing,Arts,Musician
+19,Male,8.98,91,50,84,1399,Graphic Design,Arts,Artist
+29,Male,6.61,64,82,71,1241,Programming,Technology,Data Analyst
+25,Female,8.62,66,79,74,1392,Data Analysis,Finance,Financial Analyst
+18,Female,9.68,67,66,79,908,Data Analysis,Finance,Financial Analyst
+22,Female,7.19,81,66,53,1390,Programming,Technology,Data Analyst
+24,Female,7.19,57,53,74,1024,Writing,Healthcare,Doctor
+20,Male,9.96,100,90,69,970,Programming,Technology,Data Analyst
+20,Male,6.59,95,65,96,1453,Public Speaking,Government,Civil Servant
+28,Female,7.81,93,84,96,1209,Writing,Healthcare,Doctor
+27,Male,8.04,74,98,56,1045,Writing,Education,Professor
+21,Male,9.76,58,69,97,1273,Writing,Education,Professor
+29,Male,8.97,68,97,52,1321,Public Speaking,Government,Civil Servant
+30,Female,6.94,52,60,89,1085,Graphic Design,Arts,Artist
+24,Female,9.4,63,56,77,1363,Writing,Healthcare,Doctor
+28,Female,6.11,62,81,98,1170,Programming,Technology,Data Analyst
+21,Male,8.98,78,94,73,1165,Data Analysis,Finance,Financial Analyst
+21,Female,9.66,82,50,56,1472,Writing,Education,Professor
+18,Female,8.94,82,66,72,1139,Writing,Healthcare,Doctor
+19,Male,7.43,83,79,52,1366,Public Speaking,Government,Civil Servant
+19,Female,8.21,56,94,93,1093,Programming,Technology,Data Analyst
+26,Male,8.32,54,90,50,1427,Programming,Technology,Data Analyst
+18,Female,7.07,56,72,87,1129,Writing,Healthcare,Doctor
+23,Male,9.42,84,54,83,969,Programming,Technology,Data Analyst
+27,Female,8.78,76,67,91,1272,Data Analysis,Finance,Financial Analyst
+21,Female,6.38,70,87,80,1168,Writing,Education,Professor
+21,Male,6.76,63,100,67,972,Graphic Design,Arts,Artist
+30,Male,9.97,97,73,91,1005,Writing,Arts,Musician
+22,Female,8.95,66,51,100,1046,Graphic Design,Arts,Artist
+27,Female,8.57,65,53,94,1053,Writing,Education,Professor
+20,Male,8.95,83,78,60,1438,Public Speaking,Government,Civil Servant
+22,Male,8.61,68,62,94,1258,Writing,Healthcare,Doctor
+24,Male,6.47,90,57,84,1176,Programming,Technology,Data Analyst
+29,Male,8.9,57,90,78,1475,Writing,Arts,Musician
+27,Female,9.34,86,83,72,1208,Writing,Arts,Musician
+25,Male,6.71,62,68,91,1061,Writing,Arts,Musician
+19,Male,8.02,77,57,78,1226,Data Analysis,Finance,Financial Analyst
+23,Female,7.31,79,63,91,1164,Public Speaking,Government,Civil Servant
+24,Male,8.95,91,90,90,1333,Writing,Education,Professor
+19,Female,9.24,64,66,83,1283,Graphic Design,Arts,Artist
+18,Female,8.1,66,79,96,900,Writing,Education,Professor
+23,Female,9.31,54,93,58,1193,Programming,Technology,Data Analyst
+22,Female,8.09,68,63,53,918,Public Speaking,Government,Civil Servant
+30,Female,8.78,79,90,62,1233,Public Speaking,Government,Civil Servant
+23,Male,6.72,69,66,89,1054,Writing,Education,Professor
+28,Female,8.64,88,79,85,1294,Programming,Technology,Data Analyst
+19,Male,8.23,75,50,53,1119,Public Speaking,Government,Civil Servant
+20,Male,9.44,60,73,74,1033,Data Analysis,Finance,Financial Analyst
+22,Female,8.86,81,80,70,979,Graphic Design,Arts,Artist
+24,Female,6.91,65,54,81,1053,Writing,Healthcare,Doctor
+19,Female,6.66,69,96,97,1185,Writing,Arts,Musician
+19,Female,8.94,86,74,54,1353,Writing,Education,Professor
+18,Male,9.87,50,90,69,958,Writing,Healthcare,Doctor
+26,Male,9.08,86,62,77,1304,Public Speaking,Government,Civil Servant
+24,Female,7.58,58,75,52,1419,Public Speaking,Government,Civil Servant
+23,Female,8.2,82,94,62,1384,Programming,Technology,Data Analyst
+19,Male,6.83,90,71,85,1178,Graphic Design,Arts,Artist
